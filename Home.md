@@ -2,7 +2,7 @@ Welcome to the [Artificial Intelligence Collaborative Network](https://www.colla
 
 We are a group of statisticians, lawyers, data scientists, sociologists, programmers, tech workers, policy workers and others. We meet online on the third Monday of each month at from 6pm to 7:30pm [Adelaide](https://time.is/Adelaide), South Australia time to discuss a book that investigates the intersections of: data, justice, statistics, politics, artificial intelligence and ethics.
 
-Read [below](#Reading-list) to see the books we've read, are reading and will read. We also have a [list](../blob/master/future_reading.md#future-reading-list) (that grows faster than we can get though it) of books that we'd like to read in the future. 
+Read [below](#Reading-list) to see the books we've read, are reading and will read. We also have a [list](../blob/master/future_reading.md#future-reading-list) (that grows faster than we can get through it) of books that we'd like to read in the future. 
 
 If you'd like to join, feel free to contact one of [these](../blob/master/contact.md) club members for more information or join the [AICN](https://www.collaborativenetwork.ai/contact) Slack Workspace yourself and find your way to the #ethics-bookclub channel. Its important to register through the channel because we have a [code of conduct](https://www.collaborativenetwork.ai/code-of-conduct) that we hold ourselves accountable to.
 
@@ -23,7 +23,7 @@ If you'd like to join, feel free to contact one of [these](../blob/master/contac
 | April - 2020      | Bad Blood                                  | John Carrreyeou                          | Laura     | <img src="https://pbs.twimg.com/media/EWA80LhUcAAZWqh?format=jpg&name=900x900" height="200" /> |
 | March - 2020      | Future Politics                            | Jamie Susskind                           | Kirsten   | <img src="https://pbs.twimg.com/media/ES8ShMRU0AAHjY2?format=jpg&name=900x900" height="200" /> |
 | February - 2020   | Rage Inside the Machine                    | Robert Elliott Smith                     | Anisha    |<img src="https://pbs.twimg.com/media/ESS5YKaWkAEbTbc?format=jpg&name=small" height="200" /> |
-| January - 2020    | No bookclub for summer holidays            |                                          |           |                 | 
+| January - 2020    | No book club for summer holidays            |                                          |           |                 | 
 | December - 2019   | Automating Inequality                      | Virginia Eubanks                         | Susan     | 
 | November - 2019   | Part 3: The Age of Surveillance Capitalism | Shoshana Zuboff                          | Sarah     | <img src="https://pbs.twimg.com/media/EJn_onWUUAAZ0Dz?format=jpg&name=small" height="200" /> |
 | October - 2019    | Part 2: The Age of Surveillance Capitalism | Shoshana Zuboff                          | Sal       |                  |
