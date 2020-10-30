@@ -1,6 +1,3 @@
-# Podcasts
-
-
 # Videos
 * Martin Ford's [TED talk](https://slack-redir.net/link?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DswB7Ivct8d8) "How we'll earn money in a future without jobs"
 * Dave Rubin [talks](https://slack-redir.net/link?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DzP9berDdpu0%26amp%3D%26t%3D73s) to Martin Ford about his thoughts on AI, deep learning, robots and algorithms
