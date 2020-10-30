@@ -1,0 +1,3 @@
+# Podcasts
+* Robert Elliott Smith on [Big Ideas](https://podcasts.google.com/feed/aHR0cHM6Ly93d3cuYWJjLm5ldC5hdS9yYWRpb25hdGlvbmFsL3Byb2dyYW1zL2JpZ2lkZWFzL2ZlZWQvMjg4MzA5OC9wb2RjYXN0LnhtbA/episode/aHR0cHM6Ly93d3cuYWJjLm5ldC5hdS9yYWRpb25hdGlvbmFsL3Byb2dyYW1zL2JpZ2lkZWFzL3RoZS1wcmVqdWRpY2Utb2YtYWxnb3JpdGhtcy8xMjIxNjU3OA?hl=en-AU&ved=2ahUKEwi4huzpq9vsAhUWWCsKHYEgA8gQjrkEegQIBBAF&ep=6)
+* Robert Elliott Smith on the [BBC](https://www.bbc.co.uk/programmes/w3csyvnf)
