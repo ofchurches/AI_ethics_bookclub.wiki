@@ -8,4 +8,4 @@
 
 # Other reading
 * Rise of the Robots book review by [Belinda Carr](https://slack-redir.net/link?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DqdgHJitfhjM%26amp%3D%26t%3D0s)
-* [BBC News}(https://www.bbc.com/news/technology-52340651) article quoting Martin Ford on COVID-19
+* [BBC News](https://www.bbc.com/news/technology-52340651) article quoting Martin Ford on COVID-19
