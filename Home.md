@@ -32,7 +32,7 @@ If you'd like to join, feel free to contact one of [these](#contact) club member
 | July - 2019       | [[Algorithms of Oppression]]               | Safiya Noble                             | Toby      | <img src="https://pbs.twimg.com/media/D_gEtzrUEAApjWw?format=jpg&name=900x900" height="200" /> |
 | June - 2019       | [[Made By Humans]]                         | Ellen Broad                              | Owen      | <img src="https://pbs.twimg.com/media/D9QbLQpUIAAIiYV?format=jpg&name=large" height="200" /> |
 
-[↩ Return to top](#)
+[↩ Return to book club home](#)
 
 # Future reading list
 
@@ -61,7 +61,7 @@ If you'd like to join, feel free to contact one of [these](#contact) club member
 | You Look Like a Thing and I Love You	| Janelle Shane	| Owen |
 | The Four	| Scott Galloway | |	
 | Humans Need Not Apply	| Jerry Kaplan	| Kristen |
-| Rebooting AI	| GARY MARCUS and ERNEST DAVIS | Owen |
+| Rebooting AI	| Gar Marcus and Ernest Davis | Owen |
 | Zucked	| Roger McNamee	| |
 | The Great Firewall of China	| James Griffiths	| Alicia |
 |Architects of Intelligence: The truth about AI from the people building it	| Martin Ford |	|
@@ -104,7 +104,7 @@ If you'd like to join, feel free to contact one of [these](#contact) club member
 |Hashtag Activism	| Sarah J. Jackson | |	
 | Black Software: The Internet & Racial Justice, from the AfroNet to Black Lives Matter | Charlton D. McIlwain | Owen |
 
-[↩ Return to top](#)
+[↩ Return to book club home](#)
 
 # Contact
 If you are interested in joining the book club and would like more information feel free to contact these long term members:
@@ -115,4 +115,4 @@ If you are interested in joining the book club and would like more information f
 | Kirsten Wahlstrom| [Kirsten.Wahlstrom@unisa.edu.au](mailto:Kirsten.Wahlstrom@unisa.edu.au?subject=AI%20Ethics%20Book%20Club)|
 | Owen Churches    | [@owenchurches](https://twitter.com/OwenChurches)|
 
-[↩ Return to top](#)
+[↩ Return to book club home](#)
