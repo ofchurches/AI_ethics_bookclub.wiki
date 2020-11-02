@@ -31,3 +31,5 @@ If you'd like to join, feel free to contact one of [these](../blob/master/contac
 | August - 2019     | [[Weapons of Math Destruction]]            | Cathy O'Neil                             | Kristen   |                  |
 | July - 2019       | [[Algorithms of Oppression]]               | Safiya Noble                             | Toby      | <img src="https://pbs.twimg.com/media/D_gEtzrUEAApjWw?format=jpg&name=900x900" height="200" /> |
 | June - 2019       | [[Made By Humans]]                         | Ellen Broad                              | Owen      | <img src="https://pbs.twimg.com/media/D9QbLQpUIAAIiYV?format=jpg&name=large" height="200" /> |
+
+[top](#top)
