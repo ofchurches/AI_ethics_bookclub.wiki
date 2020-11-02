@@ -104,3 +104,5 @@ If you'd like to join, feel free to contact one of [these](../blob/master/contac
 |Algorithmic Life: Calculative Devices in the Age of Big Data	| Louise Amoore |	|
 |Hashtag Activism	| Sarah J. Jackson | |	
 | Black Software: The Internet & Racial Justice, from the AfroNet to Black Lives Matter | Charlton D. McIlwain | Owen |
+
+[↩ Return to top](#)
