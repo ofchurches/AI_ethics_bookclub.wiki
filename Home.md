@@ -10,7 +10,7 @@ If you'd like to join, feel free to contact one of [these](#contact) club member
 
 | Month - Year      | Book (click for additional resources)      | Author                                   | Moderator | Post-it Note Art| 
 | ----------------  |--------------------------------------------|------------------------------------------|-----------|-----------------|
-| February - 2021   | Race After Texhnology                      | Ruha Benjamin                            | Sarah     |                 |      
+| February - 2021   | Race After Technology                      | Ruha Benjamin                            | Sarah     |                 |      
 | January - 2021    | No book club for summer holidays            |                                          |           |                 | 
 | December - 2020   | The Smart Wife                             | Yolande Strengers and<br/> Jenny Kennedy | Laura     |                 |      
 | November - 2020   | Future Histories                           | Lizzie O’Shea                            | Barbara   |                 |
@@ -45,8 +45,7 @@ If you'd like to join, feel free to contact one of [these](#contact) club member
 | Artificial Unintelligence	| Meredith Broussard	| Owen |
 | Self tracking	| Gina Neff and Dawn Nafus | Owen |
 | Technically Wrong	| Sara Wachter-Boettcher	| Owen |
-| Brotopia	| Emiy Chang	| Owen |
-| Race After Technology	| Ruha Benjamin	| Owen |
+| Brotopia	| Emily Chang	| Owen |
 | Throwing Rocks at the Google Bus	| Douglas Rushkoff	| Owen |
 | Robot Rules: Regulating Artificial Intelligence |	Jacob Turner	| Kat |
 | Twitter and Tear Gas: The Power and Fragility of Networked |	Zeynep Tufekci	| Kat |
@@ -94,7 +93,7 @@ If you'd like to join, feel free to contact one of [these](#contact) club member
 |Turned On: Science, Sex and Robots	| Kate Devlin | |	
 |Why We Drive: On Freedom, Risk and Taking Back Control	| Matthew Crawford	| |
 |The Promise of Access	| Daniel Greene	| |
-|The Future of Everytbing	| Tim Dunlop | |	
+|The Future of Everything	| Tim Dunlop | |	
 |All the Ghosts in the Machine	| Elaine Kasket	| Kristen |
 |Abolish Silicon Valley	| Wendy Liu | |	
 |The Costs of Connection: How Data Is Colonizing Human Life and Appropriating It for Capitalism	| Nick Couldry | |	
@@ -108,12 +107,12 @@ If you'd like to join, feel free to contact one of [these](#contact) club member
 [↩ Return to top](#)
 
 # Contact
-If you are interested in joining the bookclub and would like more information feel free to contact these long term members:
+If you are interested in joining the book club and would like more information feel free to contact these long term members:
 
 | Name          | Contact     |
 | ------------- |-------------|
 | Name 1        | Contact 1   |
-| Kirsten Wahlstrom| [Kirsten.Wahlstrom@unisa.edu.au](mailto:Kirsten.Wahlstrom@unisa.edu.au?subject=AI%20Ethics%20Bookclub)|
+| Kirsten Wahlstrom| [Kirsten.Wahlstrom@unisa.edu.au](mailto:Kirsten.Wahlstrom@unisa.edu.au?subject=AI%20Ethics%20Book%20Club)|
 | Owen Churches    | [@owenchurches](https://twitter.com/OwenChurches)|
 
 [↩ Return to top](#)
