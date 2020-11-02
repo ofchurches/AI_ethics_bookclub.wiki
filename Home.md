@@ -4,7 +4,7 @@ We are a group of statisticians, lawyers, data scientists, sociologists, program
 
 Read [below](#Reading-list) to see the books we've read, are reading and will read. We also have a [list](#Future-reading-list) (that grows faster than we can get through it) of books that we'd like to read in the future. 
 
-If you'd like to join, feel free to contact one of [these](../blob/master/contact.md) club members for more information or join the [AICN](https://www.collaborativenetwork.ai/contact) Slack Workspace yourself and find your way to the #ethics-bookclub channel. Its important to register through the channel because we have a [code of conduct](https://www.collaborativenetwork.ai/code-of-conduct) that we hold ourselves accountable to.
+If you'd like to join, feel free to contact one of [these](#contact) club members for more information or join the [AICN](https://www.collaborativenetwork.ai/contact) Slack Workspace yourself and find your way to the #ethics-bookclub channel. Its important to register through the channel because we have a [code of conduct](https://www.collaborativenetwork.ai/code-of-conduct) that we hold ourselves accountable to.
 
 # Reading list
 
@@ -104,5 +104,16 @@ If you'd like to join, feel free to contact one of [these](../blob/master/contac
 |Algorithmic Life: Calculative Devices in the Age of Big Data	| Louise Amoore |	|
 |Hashtag Activism	| Sarah J. Jackson | |	
 | Black Software: The Internet & Racial Justice, from the AfroNet to Black Lives Matter | Charlton D. McIlwain | Owen |
+
+[↩ Return to top](#)
+
+# Contact
+If you are interested in joining the bookclub and would like more information feel free to contact these long term members:
+
+| Name          | Contact     |
+| ------------- |-------------|
+| Name 1        | Contact 1   |
+| Kirsten Wahlstrom| [Kirsten.Wahlstrom@unisa.edu.au](mailto:Kirsten.Wahlstrom@unisa.edu.au?subject=AI%20Ethics%20Bookclub)|
+| Owen Churches    | [@owenchurches](https://twitter.com/OwenChurches)|
 
 [↩ Return to top](#)
