@@ -101,8 +101,11 @@ If you'd like to join, feel free to contact one of [these](#contact) club member
 |Cloud Ethics: Algorithms and the Attributes of Ourselves and Others	| Louise Amoore | |	
 |The Data Gaze: Capitalism, Power and Perception	| David Beer	| |
 |Algorithmic Life: Calculative Devices in the Age of Big Data	| Louise Amoore |	|
-|Hashtag Activism	| Sarah J. Jackson | |	
+| Hashtag Activism	| Sarah J. Jackson | |	
 | Black Software: The Internet & Racial Justice, from the AfroNet to Black Lives Matter | Charlton D. McIlwain | Owen |
+| AI in the Wild: Sustainability in the Age of Artificial Intelligence |	Peter Dauvergne |
+| Deep Fakes and the Infocalypse | Nina Schick |
+| Geek Heresy: Rescuing Social Change from the Cult of Technology | Kentaro Toyama |
 
 [↩ Return to book club home](#)
 
