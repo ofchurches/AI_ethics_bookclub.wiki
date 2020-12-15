@@ -10,6 +10,7 @@ If you'd like to join, feel free to contact one of [these](#contact) club member
 
 | Month - Year      | Book (click for additional resources)      | Author                                   | Moderator | Post-it Note Art| 
 | ----------------  |--------------------------------------------|------------------------------------------|-----------|-----------------|
+| March - 2021      | Technology and the Virtue                  | Shannon Vallor                           | Kirsten   |                 |  
 | February - 2021   | Race After Technology                      | Ruha Benjamin                            | Sarah     |                 |      
 | January - 2021    | No book club for summer holidays            |                                          |           |                 | 
 | December - 2020   | [[The Smart Wife]]                             | Yolande Strengers and<br/> Jenny Kennedy | Laura     | <img src="https://pbs.twimg.com/media/EpPWhH5VEAAV-Ea?format=jpg&name=large" height="200" />                |      
