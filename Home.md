@@ -12,7 +12,7 @@ If you'd like to join, feel free to contact one of [these](#contact) club member
 | ----------------  |--------------------------------------------|------------------------------------------|-----------|-----------------|
 | February - 2021   | Race After Technology                      | Ruha Benjamin                            | Sarah     |                 |      
 | January - 2021    | No book club for summer holidays            |                                          |           |                 | 
-| December - 2020   | [[The Smart Wife]]                             | Yolande Strengers and<br/> Jenny Kennedy | Laura     |                 |      
+| December - 2020   | [[The Smart Wife]]                             | Yolande Strengers and<br/> Jenny Kennedy | Laura     | <img src="https://pbs.twimg.com/media/EpPWhH5VEAAV-Ea?format=jpg&name=large" height="200" />                |      
 | November - 2020   | [[Future Histories]]                       | Lizzie O’Shea                            | Barbara   | <img src="https://pbs.twimg.com/media/Emf2Z_XUYAEbBax?format=jpg&name=900x900" height="200" />                |
 | October - 2020    | [[Net Privacy]]                            | Sacha Molitorisz                         | Laura     | <img src="https://pbs.twimg.com/media/EkLHRkgUcAM9hFZ?format=jpg&name=900x900" height="200" />                |
 | September - 2020  | [[Design Justice]]                         | Sasha Costanza-Chock                     | Anisha    | <img src="https://pbs.twimg.com/media/EiVQe8bUwAIKA63?format=jpg&name=large" height="200" /> |
