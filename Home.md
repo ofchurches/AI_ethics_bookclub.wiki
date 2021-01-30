@@ -7,12 +7,17 @@ Read [below](#Reading-list) to see the books we've read, are reading and will re
 If you'd like to join, feel free to contact one of [these](#contact) club members for more information or join the [AICN](https://www.collaborativenetwork.ai/contact) Slack Workspace yourself and find your way to the #ethics-bookclub channel. Its important to register through the channel because we have a [code of conduct](https://www.collaborativenetwork.ai/code-of-conduct) that we hold ourselves accountable to.
 
 # Reading list
-
 ## Upcoming
-| Month - Year      | Book (click for additional resources)      | Author                                   | Moderator | Post-it Note Art| 
-| ----------------  |--------------------------------------------|------------------------------------------|-----------|-----------------|
-| March - 2021      | Technology and the Virtue                  | Shannon Vallor                           | Kirsten   |                 |  
-| February - 2021   | Race After Technology                      | Ruha Benjamin                            | Sarah     |                 |  
+| Month - Year      | Book (click for additional resources)      | Author                                   | Moderator |
+| ----------------  |--------------------------------------------|------------------------------------------|-----------|
+| February - 2021   | *Double header*: Targeted/Mindf*ck         | Brittany Kaiser/Christopher Wylie        | Owen      |
+| February - 2021   | Race After Technology                      | Ruha Benjamin                            | Sarah     | 
+| March - 2021      | Technology and the Virtue                  | Shannon Vallor                           | Kirsten   |
+| April- 2021       | Race After Technology                      | Ruha Benjamin                            | Sarah     | 
+| May- 2021         | Technology and the Virtue                  | Shannon Vallor                           | Kirsten   |
+| June- 2021        | Race After Technology                      | Ruha Benjamin                            | Sarah     | 
+| July- 2021        | Technology and the Virtue                  | Shannon Vallor                           | Kirsten   |
+
 
 ## Previous
 | Month - Year      | Book (click for additional resources)      | Author                                   | Moderator | Post-it Note Art|    
