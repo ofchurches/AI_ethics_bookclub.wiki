@@ -11,12 +11,11 @@ If you'd like to join, feel free to contact one of [these](#contact) club member
 | Month - Year      | Book (click for additional resources)      | Author                                   | Moderator |
 | ----------------  |--------------------------------------------|------------------------------------------|-----------|
 | February - 2021   | *Double header*: Targeted/Mindf*ck         | Brittany Kaiser/Christopher Wylie        | Owen      |
-| February - 2021   | Race After Technology                      | Ruha Benjamin                            | Sarah     | 
-| March - 2021      | Technology and the Virtue                  | Shannon Vallor                           | Kirsten   |
-| April- 2021       | Race After Technology                      | Ruha Benjamin                            | Sarah     | 
-| May- 2021         | Technology and the Virtue                  | Shannon Vallor                           | Kirsten   |
-| June- 2021        | Race After Technology                      | Ruha Benjamin                            | Sarah     | 
-| July- 2021        | Technology and the Virtue                  | Shannon Vallor                           | Kirsten   |
+| March- 2021       | Race After Technology                      | Ruha Benjamin                            | Sarah     | 
+| April- 2021       | Technology and the Virtue                  | Shannon Vallor                           | Kirsten   |
+| May- 2021         | Deepfakes                                  | Nina Schick                              | Tobin     |
+| June- 2021        | Artificial Unintelligence                  | Meredith Broussard                       | Anisha    | 
+| July- 2021        | If...Then Algorithmic Power and Politics   | Taina Bucher                             | Kirsten   |
 
 
 ## Previous
