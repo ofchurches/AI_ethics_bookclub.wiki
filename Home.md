@@ -8,10 +8,14 @@ If you'd like to join, feel free to contact one of [these](#contact) club member
 
 # Reading list
 
+## Upcoming
+
 | Month - Year      | Book (click for additional resources)      | Author                                   | Moderator | Post-it Note Art| 
 | ----------------  |--------------------------------------------|------------------------------------------|-----------|-----------------|
 | March - 2021      | Technology and the Virtue                  | Shannon Vallor                           | Kirsten   |                 |  
-| February - 2021   | Race After Technology                      | Ruha Benjamin                            | Sarah     |                 |      
+| February - 2021   | Race After Technology                      | Ruha Benjamin                            | Sarah     |                 |  
+
+| Month - Year      | Book (click for additional resources)      | Author                                   | Moderator | Post-it Note Art|     
 | January - 2021    | No book club for summer holidays            |                                          |           |                 | 
 | December - 2020   | [[The Smart Wife]]                             | Yolande Strengers and<br/> Jenny Kennedy | Laura     | <img src="https://pbs.twimg.com/media/EpPWhH5VEAAV-Ea?format=jpg&name=large" height="200" />                |      
 | November - 2020   | [[Future Histories]]                       | Lizzie O’Shea                            | Barbara   | <img src="https://pbs.twimg.com/media/Emf2Z_XUYAEbBax?format=jpg&name=900x900" height="200" />                |
