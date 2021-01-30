@@ -10,7 +10,7 @@ If you'd like to join, feel free to contact one of [these](#contact) club member
 ## Upcoming
 | Month - Year      | Book (click for additional resources)      | Author                                   | Moderator |
 | ----------------  |--------------------------------------------|------------------------------------------|-----------|
-| February - 2021   | *Double header*: Targeted/Mindf*ck         | Brittany Kaiser/Christopher Wylie        | Owen      |
+| February - 2021   | *Double header*: [[Targeted and Mindf*ck]] | Brittany Kaiser/Christopher Wylie        | Owen      |
 | March- 2021       | Race After Technology                      | Ruha Benjamin                            | Sarah     | 
 | April- 2021       | Technology and the Virtue                  | Shannon Vallor                           | Kirsten   |
 | May- 2021         | Deepfakes                                  | Nina Schick                              | Tobin     |
