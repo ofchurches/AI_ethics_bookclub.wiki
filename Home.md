@@ -52,7 +52,6 @@ If you'd like to join, feel free to contact one of [these](#contact) club member
 |Sensemaking	| Christian Madsbjerg	| Stuart |
 | Hello World |	Hannah Fry	| Owen |
 | Valley of the Gods |	Alexandra Wolfe	| Owen |
-| Artificial Unintelligence	| Meredith Broussard	| Owen |
 | Self tracking	| Gina Neff and Dawn Nafus | Owen |
 | Technically Wrong	| Sara Wachter-Boettcher	| Owen |
 | Brotopia	| Emily Chang	| Owen |
@@ -77,7 +76,6 @@ If you'd like to join, feel free to contact one of [these](#contact) club member
 |Architects of Intelligence: The truth about AI from the people building it	| Martin Ford |	|
 |Dark Matters	| Simone Browne	| |
 |Too Smart	| Jason Sadowski	| |
-|Technology and the Virtue	| Shannon Vallor	| |
 |Artificial Intelligence: A Guide for Thinking Humans	| Melanie Mitchelle | |	
 |A Human Algorithm	| Flynn Conemann | |	
 |Webtopia – the world-wide wreck of tech	| Peter Lewis | |	
@@ -87,7 +85,6 @@ If you'd like to join, feel free to contact one of [these](#contact) club member
 |Re-engineering Humanity	| Evan Selinger | |	
 |The Ethical Algorithm: The Science of Socially Aware Algorithm Design	| Michael Kearns and Aaron Roth | |	
 |Bit Tyrants: The Political Economy of Silicon Valley	| Rob Larson	| |
-|If ... then : algorithmic power and politics	| Taina Bucher	| Kirsten |
 |Machines Like Me	| Ian McEwan	| Donna |
 |Data Feminism	| Catherine D'Ignazio and Lauren F. Klein | |	
 |The Smart Enough City: Putting Technology in Its Place to Reclaim Our Urban Future	| Ben Green | |	
@@ -114,7 +111,6 @@ If you'd like to join, feel free to contact one of [these](#contact) club member
 | Hashtag Activism	| Sarah J. Jackson | |	
 | Black Software: The Internet & Racial Justice, from the AfroNet to Black Lives Matter | Charlton D. McIlwain | Owen |
 | AI in the Wild: Sustainability in the Age of Artificial Intelligence |	Peter Dauvergne |
-| Deep Fakes and the Infocalypse | Nina Schick |
 | Geek Heresy: Rescuing Social Change from the Cult of Technology | Kentaro Toyama |
 
 [↩ Return to book club home](#)
