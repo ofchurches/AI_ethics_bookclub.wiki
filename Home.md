@@ -8,8 +8,10 @@ If you'd like to join, feel free to contact one of [these](#contact) club member
 
 # Table of Contents
 [1. Upcoming](#Upcoming)
+
 [2. Previous](#Previous)
-[3. Future](#Future reading list)
+
+[3. Future](#Future-reading-list)
 
 # Reading list
 ## Upcoming
