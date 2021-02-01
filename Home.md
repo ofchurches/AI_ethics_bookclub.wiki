@@ -24,6 +24,7 @@ If you'd like to join, feel free to contact one of [these](#contact) club member
 | June- 2021        | Artificial Unintelligence                  | Meredith Broussard                       | Anisha    | 
 | July- 2021        | If...Then Algorithmic Power and Politics   | Taina Bucher                             | Kirsten   |
 
+[↩ Return to book club home](#)
 
 ## Previous
 | Month - Year      | Book (click for additional resources)      | Author                                   | Moderator | Post-it Note Art|    
