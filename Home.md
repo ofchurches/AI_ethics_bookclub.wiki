@@ -7,11 +7,11 @@ Read [below](#Reading-list) to see the books we've read, are reading and will re
 If you'd like to join, feel free to contact one of [these](#contact) club members for more information or join the [AICN](https://www.collaborativenetwork.ai/contact) Slack Workspace yourself and find your way to the #ethics-bookclub channel. Its important to register through the channel because we have a [code of conduct](https://www.collaborativenetwork.ai/code-of-conduct) that we hold ourselves accountable to.
 
 # Table of Contents
-[1. Upcoming](#Upcoming)
+[1. Upcoming books](#Upcoming)
 
-[2. Previous](#Previous)
+[2. Previously read](#Previous)
 
-[3. Future](#Future-reading-list)
+[3. Future reading list](#Future-reading-list)
 
 # Reading list
 ## Upcoming
