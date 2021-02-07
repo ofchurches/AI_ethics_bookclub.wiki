@@ -120,7 +120,8 @@ If you'd like to join, feel free to contact one of [these](#contact) club member
 | Black Software: The Internet & Racial Justice, from the AfroNet to Black Lives Matter | Charlton D. McIlwain | Owen |
 | AI in the Wild: Sustainability in the Age of Artificial Intelligence |	Peter Dauvergne |
 | Geek Heresy: Rescuing Social Change from the Cult of Technology | Kentaro Toyama |
-
+| Humankind | Rutger Bregman | Laura | 
+  
 [↩ Return to book club home](#)
 
 # Contact
