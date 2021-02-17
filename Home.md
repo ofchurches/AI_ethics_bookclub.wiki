@@ -17,7 +17,6 @@ If you'd like to join, feel free to contact one of [these](#contact) club member
 ## Upcoming
 | Month - Year      | Book (click for additional resources)      | Author                                   | Moderator |
 | ----------------  |--------------------------------------------|------------------------------------------|-----------|
-| February - 2021   | *Double header*: [[Targeted and Mindf*ck]] | Brittany Kaiser/Christopher Wylie        | Owen      |
 | March- 2021       | Race After Technology                      | Ruha Benjamin                            | Sarah     | 
 | April- 2021       | Technology and the Virtue                  | Shannon Vallor                           | Kirsten   |
 | May- 2021         | Deepfakes                                  | Nina Schick                              | Tobin     |
@@ -29,6 +28,7 @@ If you'd like to join, feel free to contact one of [these](#contact) club member
 ## Previous
 | Month - Year      | Book (click for additional resources)      | Author                                   | Moderator | Post-it Note Art|    
 | ----------------  |--------------------------------------------|------------------------------------------|-----------|-----------------| 
+| February - 2021   | *Double header*: [[Targeted and Mindf*ck]] | Brittany Kaiser/Christopher Wylie        | Owen      | <img src="https://pbs.twimg.com/media/EuKVzcqU4AEHF7r?format=jpg&name=large" height="200" />                |
 | January - 2021    | No book club for summer holidays            |                                          |           |                 | 
 | December - 2020   | [[The Smart Wife]]                             | Yolande Strengers and<br/> Jenny Kennedy | Laura     | <img src="https://pbs.twimg.com/media/EpPWhH5VEAAV-Ea?format=jpg&name=large" height="200" />                |      
 | November - 2020   | [[Future Histories]]                       | Lizzie O’Shea                            | Barbara   | <img src="https://pbs.twimg.com/media/Emf2Z_XUYAEbBax?format=jpg&name=900x900" height="200" />                |
