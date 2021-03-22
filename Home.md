@@ -17,7 +17,7 @@ If you'd like to join, feel free to contact one of [these](#contact) club member
 ## Upcoming
 | Month - Year      | Book (click for additional resources)      | Author                                   | Moderator |
 | ----------------  |--------------------------------------------|------------------------------------------|-----------|
-| April- 2021       | Technology and the Virtue                  | Shannon Vallor                           | Kirsten   |
+| April- 2021       | [[Technology and the Virtue]]              | Shannon Vallor                           | Kirsten   |
 | May- 2021         | Deepfakes                                  | Nina Schick                              | Tobin     |
 | June- 2021        | Artificial Unintelligence                  | Meredith Broussard                       | Anisha    | 
 | July- 2021        | If...Then Algorithmic Power and Politics   | Taina Bucher                             | Kirsten   |
