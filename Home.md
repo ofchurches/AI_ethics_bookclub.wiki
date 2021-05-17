@@ -17,8 +17,6 @@ If you'd like to join, feel free to contact one of [these](#contact) club member
 ## Upcoming
 | Month - Year      | Book (click for additional resources)      | Author                                   | Moderator |
 | ----------------  |--------------------------------------------|------------------------------------------|-----------|
-| April- 2021       | [[Technology and the Virtue]]              | Shannon Vallor                           | Kirsten   |
-| May- 2021         | Deepfakes                                  | Nina Schick                              | Tobin     |
 | June- 2021        | Artificial Unintelligence                  | Meredith Broussard                       | Anisha    | 
 | July- 2021        | If...Then Algorithmic Power and Politics   | Taina Bucher                             | Kirsten   |
 
@@ -27,6 +25,8 @@ If you'd like to join, feel free to contact one of [these](#contact) club member
 ## Previous
 | Month - Year      | Book (click for additional resources)      | Author                                   | Moderator | Post-it Note Art|    
 | ----------------  |--------------------------------------------|------------------------------------------|-----------|-----------------| 
+| May- 2021         | [[Deepfakes]]                                  | Nina Schick                              | Tobin     | <img src="https://pbs.twimg.com/media/E1kRYorVkAEWrEg?format=jpg&name=900x900" height="200" />                |
+| April- 2021       | [[Technology and the Virtue]]              | Shannon Vallor                           | Kirsten   |  <img src="https://pbs.twimg.com/media/EzIIlF_VoAAUHgE?format=jpg&name=900x900" height="200" />                |
 | March- 2021       | [[Race After Technology]]                  | Ruha Benjamin                            | Sarah     |  <img src="https://pbs.twimg.com/media/EwfnZDGVIAAP8h_?format=jpg&name=900x900" height="200" />                |
 | February - 2021   | *Double header*: [[Targeted and Mindf*ck]] | Brittany Kaiser/Christopher Wylie        | Owen      | <img src="https://pbs.twimg.com/media/EuKVzcqU4AEHF7r?format=jpg&name=large" height="200" />                |
 | January - 2021    | No book club for summer holidays            |                                          |           |                 | 
