@@ -121,7 +121,8 @@ If you'd like to join, feel free to contact one of [these](#contact) club member
 | AI in the Wild: Sustainability in the Age of Artificial Intelligence |	Peter Dauvergne |
 | Geek Heresy: Rescuing Social Change from the Cult of Technology | Kentaro Toyama |
 | Humankind | Rutger Bregman | Laura | 
-| Virtual Competition: The Promise and Perils of the Algorithm-Driven Economy | Ariel Ezrachi and Maurice E. Stucke |
+| Virtual Competition: The Promise and Perils of the Algorithm-Driven Economy | Ariel Ezrachi and Maurice E. Stucke | Owen |
+| Predict and Surveil | Sarah Brayne | Laura |
   
 [↩ Return to book club home](#)
 
