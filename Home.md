@@ -123,6 +123,9 @@ If you'd like to join, feel free to contact one of [these](#contact) club member
 | Humankind | Rutger Bregman | Laura | 
 | Virtual Competition: The Promise and Perils of the Algorithm-Driven Economy | Ariel Ezrachi and Maurice E. Stucke | Owen |
 | Predict and Surveil | Sarah Brayne | Laura |
+| Artificial Intelligence for a better future: An ecosystem perspective on the ethics of AI and emerging digital technologies |	Bernd Stahl | Kirsten |
+| Privacy is Power | Carissa Veliz | Anisha |
+| Atlas of AI | Kate Crawford | Barbara |
   
 [↩ Return to book club home](#)
 
