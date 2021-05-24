@@ -72,7 +72,6 @@ If you'd like to join, feel free to contact one of [these](#contact) club member
 | Privacy in Context	| Helen Nissenbaum	| |
 | The AI Mirror: Rebuilding Our Humanity in an Age of Machine Thinking |	Shannon Vallor	| Alicia |
 | Nobody’s Victim	| Carrie Goldberg	| Owen |
-| Human Compatible: Artificial Intelligence and the Problem of Control	| Stuart Russell |	Kristen |
 | The Big Nine: How the Tech Titans and Their Thinking Machines Could Warp Humanity	| Amy Webb	| Owen |
 | The Darkening Web	| Alexander Klimburg	| Owen |
 | Trick Mirror	| Jia Tolentino	| Owen |
