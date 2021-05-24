@@ -19,6 +19,7 @@ If you'd like to join, feel free to contact one of [these](#contact) club member
 | ----------------  |--------------------------------------------|------------------------------------------|-----------|
 | June- 2021        | [[Artificial Unintelligence]]              | Meredith Broussard                       | Anisha    | 
 | July- 2021        | If...Then Algorithmic Power and Politics   | Taina Bucher                             | Kirsten   |
+| August- 2011      | Human Compatible                           | Stuart Russell                           | Laura     |
 
 [↩ Return to book club home](#)
 
