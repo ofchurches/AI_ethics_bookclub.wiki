@@ -20,6 +20,7 @@ If you'd like to join, feel free to contact one of [these](#contact) club member
 | June - 2021        | [[Artificial Unintelligence]]              | Meredith Broussard                       | Anisha    | 
 | July - 2021        | If...Then Algorithmic Power and Politics   | Taina Bucher                             | Kirsten   |
 | August - 2011      | Human Compatible                           | Stuart Russell                           | Laura     |
+| September - 2021   | Atlas of AI                                | Kate Crawford                            | Barbara   |
 
 [↩ Return to book club home](#)
 
@@ -125,7 +126,6 @@ If you'd like to join, feel free to contact one of [these](#contact) club member
 | Predict and Surveil | Sarah Brayne | Laura |
 | Artificial Intelligence for a better future: An ecosystem perspective on the ethics of AI and emerging digital technologies |	Bernd Stahl | Kirsten |
 | Privacy is Power | Carissa Veliz | Anisha |
-| Atlas of AI | Kate Crawford | Barbara |
   
 [↩ Return to book club home](#)
 
