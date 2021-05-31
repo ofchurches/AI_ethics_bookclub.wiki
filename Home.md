@@ -21,6 +21,7 @@ If you'd like to join, feel free to contact one of [these](#contact) club member
 | July - 2021        | If...Then Algorithmic Power and Politics   | Taina Bucher                             | Kirsten   |
 | August - 2011      | Human Compatible                           | Stuart Russell                           | Laura     |
 | September - 2021   | Atlas of AI                                | Kate Crawford                            | Barbara   |
+|Artificial Intelligence: A Guide for Thinking Humans	          | Melanie Mitchell                         | Olivia    |	
 
 [↩ Return to book club home](#)
 
@@ -85,7 +86,6 @@ If you'd like to join, feel free to contact one of [these](#contact) club member
 |Architects of Intelligence: The truth about AI from the people building it	| Martin Ford |	|
 |Dark Matters	| Simone Browne	| |
 |Too Smart	| Jason Sadowski	| |
-|Artificial Intelligence: A Guide for Thinking Humans	| Melanie Mitchelle | |	
 |A Human Algorithm	| Flynn Conemann | |	
 |Webtopia – the world-wide wreck of tech	| Peter Lewis | |	
 |Responsible Artificial Intelligence	| Virginia Dignim	| |
