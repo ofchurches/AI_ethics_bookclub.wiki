@@ -21,7 +21,8 @@ If you'd like to join, feel free to contact one of [these](#contact) club member
 | July - 2021        | If...Then Algorithmic Power and Politics   | Taina Bucher                             | Kirsten   |
 | August - 2011      | Human Compatible                           | Stuart Russell                           | Laura     |
 | September - 2021   | Atlas of AI                                | Kate Crawford                            | Barbara   |
-|Artificial Intelligence: A Guide for Thinking Humans	          | Melanie Mitchell                         | Olivia    |	
+| October - 2021     | Artificial Intelligence: A Guide for Thinking Humans | Melanie Mitchell               | Olivia    |
+| November - 2021    | The Great Firewall of China	          | James Griffiths	                     | Alicia    |	
 
 [↩ Return to book club home](#)
 
