@@ -17,7 +17,6 @@ If you'd like to join, feel free to contact one of [these](#contact) club member
 ## Upcoming
 | Month - Year      | Book (click for additional resources)      | Author                                   | Moderator |
 | ----------------  |--------------------------------------------|------------------------------------------|-----------|
-| June - 2021        | [[Artificial Unintelligence]]              | Meredith Broussard                       | Anisha    | 
 | July - 2021        | If...Then Algorithmic Power and Politics   | Taina Bucher                             | Kirsten   |
 | August - 2011      | Human Compatible                           | Stuart Russell                           | Laura     |
 | September - 2021   | Atlas of AI                                | Kate Crawford                            | Barbara   |
@@ -29,6 +28,7 @@ If you'd like to join, feel free to contact one of [these](#contact) club member
 ## Previous
 | Month - Year      | Book (click for additional resources)      | Author                                   | Moderator | Post-it Note Art|    
 | ----------------  |--------------------------------------------|------------------------------------------|-----------|-----------------| 
+| June - 2021        | [[Artificial Unintelligence]]              | Meredith Broussard                       | Anisha    |   https://twitter.com/OwenChurches/status/1406519078450176002/photo/1  |
 | May - 2021         | [[Deep Fakes]]                                  | Nina Schick                              | Tobin     | <img src="https://pbs.twimg.com/media/E1kRYorVkAEWrEg?format=jpg&name=900x900" height="200" />                |
 | April - 2021       | [[Technology and the Virtue]]              | Shannon Vallor                           | Kirsten   |  <img src="https://pbs.twimg.com/media/EzIIlF_VoAAUHgE?format=jpg&name=900x900" height="200" />                |
 | March - 2021       | [[Race After Technology]]                  | Ruha Benjamin                            | Sarah     |  <img src="https://pbs.twimg.com/media/EwfnZDGVIAAP8h_?format=jpg&name=900x900" height="200" />                |
