@@ -17,7 +17,6 @@ If you'd like to join, feel free to contact one of [these](#contact) club member
 ## Upcoming
 | Month - Year      | Book (click for additional resources)      | Author                                   | Moderator |
 | ----------------  |--------------------------------------------|------------------------------------------|-----------|
-| July - 2021        | [[If...Then Algorithmic Power and Politics]]   | Taina Bucher                             | Kirsten   |
 | August - 2011      | Human Compatible                           | Stuart Russell                           | Laura     |
 | September - 2021   | Atlas of AI                                | Kate Crawford                            | Barbara   |
 | October - 2021     | Artificial Intelligence: A Guide for Thinking Humans | Melanie Mitchell               | Olivia    |
@@ -28,6 +27,7 @@ If you'd like to join, feel free to contact one of [these](#contact) club member
 ## Previous
 | Month - Year      | Book (click for additional resources)      | Author                                   | Moderator | Post-it Note Art|    
 | ----------------  |--------------------------------------------|------------------------------------------|-----------|-----------------| 
+| July - 2021        | [[If...Then Algorithmic Power and Politics]]   | Taina Bucher                             | Kirsten   | <img src="https://pbs.twimg.com/media/E6pRUvHVUAEVjCw?format=jpg&name=900x900" height="200" />|
 | June - 2021        | [[Artificial Unintelligence]]              | Meredith Broussard                       | Anisha    |  <img src="https://pbs.twimg.com/media/E4T1pJGUcAIyLhq?format=jpg&name=900x900" height="200" />   |
 | May - 2021         | [[Deep Fakes]]                                  | Nina Schick                              | Tobin     | <img src="https://pbs.twimg.com/media/E1kRYorVkAEWrEg?format=jpg&name=900x900" height="200" />                |
 | April - 2021       | [[Technology and the Virtue]]              | Shannon Vallor                           | Kirsten   |  <img src="https://pbs.twimg.com/media/EzIIlF_VoAAUHgE?format=jpg&name=900x900" height="200" />                |
