@@ -17,7 +17,7 @@ If you'd like to join, feel free to contact one of [these](#contact) club member
 ## Upcoming
 | Month - Year      | Book (click for additional resources)      | Author                                   | Moderator |
 | ----------------  |--------------------------------------------|------------------------------------------|-----------|
-| August - 2011      | Human Compatible                           | Stuart Russell                           | Laura     |
+| August - 2011      | [[Human Compatible]]                       | Stuart Russell                           | Laura     |
 | September - 2021   | Atlas of AI                                | Kate Crawford                            | Barbara   |
 | October - 2021     | Artificial Intelligence: A Guide for Thinking Humans | Melanie Mitchell               | Olivia    |
 | November - 2021    | The Great Firewall of China	          | James Griffiths	                     | Alicia    |	
