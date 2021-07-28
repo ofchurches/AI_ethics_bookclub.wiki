@@ -60,6 +60,7 @@ If you'd like to join, feel free to contact one of [these](#contact) club member
 
 | Book          | Author      | Suggested By  |
 | ------------- |-------------| --------------|
+| Heartificial Intelligence: Embracing Our Humanity to Maximize Machines | John Havens | Owen |
 |The Black Box Society: The Secret Algorithms that Control Money and Information |	Frank Pasquale	| |
 |Sensemaking	| Christian Madsbjerg	| Stuart |
 | Hello World |	Hannah Fry	| Owen |
