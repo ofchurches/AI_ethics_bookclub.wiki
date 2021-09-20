@@ -26,7 +26,7 @@ If you'd like to join, feel free to contact one of [these](#contact) club member
 | Month - Year      | Book (click for additional resources)      | Author                                   | Moderator | Post-it Note Art|    
 | ----------------  |--------------------------------------------|------------------------------------------|-----------|-----------------| 
 | September - 2021   | [[Atlas of AI]]                           | Kate Crawford                            | Barbara   | <img src="https://pbs.twimg.com/media/E_tiX5DVEAQLfEm?format=jpg&name=900x900" height="200" /> |
-| August - 2011      | [[Human Compatible]]                       | Stuart Russell                           | Laura     | <img src="https://twitter.com/OwenChurches/status/1427226591352942592/photo/1" height="200" /> |
+| August - 2011      | [[Human Compatible]]                       | Stuart Russell                           | Laura     | <img src="https://pbs.twimg.com/media/E86HBG6VEAArrOw?format=jpg&name=900x900" height="200" /> |
 | July - 2021        | [[If...Then Algorithmic Power and Politics]]   | Taina Bucher                             | Kirsten   | <img src="https://pbs.twimg.com/media/E6pRUvHVUAEVjCw?format=jpg&name=900x900" height="200" />|
 | June - 2021        | [[Artificial Unintelligence]]              | Meredith Broussard                       | Anisha    |  <img src="https://pbs.twimg.com/media/E4T1pJGUcAIyLhq?format=jpg&name=900x900" height="200" />   |
 | May - 2021         | [[Deep Fakes]]                                  | Nina Schick                              | Tobin     | <img src="https://pbs.twimg.com/media/E1kRYorVkAEWrEg?format=jpg&name=900x900" height="200" />                |
