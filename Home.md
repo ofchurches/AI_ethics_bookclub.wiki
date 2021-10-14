@@ -17,7 +17,7 @@ If you'd like to join, feel free to contact one of [these](#contact) club member
 ## Upcoming
 | Month - Year      | Book (click for additional resources)      | Author                                   | Moderator |
 | ----------------  |--------------------------------------------|------------------------------------------|-----------|
-| October - 2021     | Artificial Intelligence: A Guide for Thinking Humans | Melanie Mitchell               | Olivia    |
+| October - 2021     | [[Artificial Intelligence: A Guide for Thinking Humans]] | Melanie Mitchell               | Olivia    |
 | November - 2021    | The Great Firewall of China	          | James Griffiths	                     | Alicia    |	
 
 [↩ Return to book club home](#)
