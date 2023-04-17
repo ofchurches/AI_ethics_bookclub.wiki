@@ -17,9 +17,9 @@ If you'd like to join, feel free to contact one of [these](#contact) club member
 ## Upcoming
 | Month - Year      | Book (click for additional resources)      | Author                                   | Moderator |
 | ----------------  |--------------------------------------------|------------------------------------------|-----------|
-| May 2023    | The Data Gaze: Capitalism, Power and Perception| David Beer              | Kristen  |
-| June 2023   | Computer Power and Human Reason		          | Joseph Weizenbaum                     | Alex |	
-	Kirsten
+| May 2023    | The Data Gaze: Capitalism, Power and Perception| David Beer   | Kristen  |
+| June 2023   | Computer Power and Human Reason		          | Joseph Weizenbaum  | Alex |	
+	
 
 
 [↩ Return to book club home](#)
