@@ -19,9 +19,11 @@ If you'd like to join, feel free to contact one of [these](#contact) club member
 | ----------------  |--------------------------------------------|------------------------------------------|-----------|
 | May 2023    | The Data Gaze: Capitalism, Power and Perception| David Beer   | Kristen  |
 | June 2023   | Computer Power and Human Reason		          | Joseph Weizenbaum  | Alex |	
-| July 2023   |           | | Film ? |	
-| August 2023   | Privacy is Power     | Carissa Veliz | ? |	
+| July 2023   | I, Robot | Alex Proyas | Film - Bookclub Discussion |	
+| August 2023   | Privacy is Power: Why and How You Should Take Back Control of Your Data  | Carissa Veliz | Anisha |	
 | September 2023   | Turned On: Science, Sex and Robots	          | Kate Devlin | ? |	
+| October 2023   | Privacy in Context | Helen Nissenbaum | Kirsten |	
+| November 2023   | Machines Behaving Badly: The Morality of AI  | Toby Walsh | Anisha |	
 
 [↩ Return to book club home](#)
 
