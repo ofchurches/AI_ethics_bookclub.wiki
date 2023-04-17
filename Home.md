@@ -19,7 +19,7 @@ If you'd like to join, feel free to contact one of [these](#contact) club member
 | ----------------  |--------------------------------------------|------------------------------------------|-----------|
 | May 2023    | The Data Gaze: Capitalism, Power and Perception| David Beer   | Kristen  |
 | June 2023   | Computer Power and Human Reason		          | Joseph Weizenbaum  | Alex |	
-| July 2023   | I, Robot | Alex Proyas | Film - Bookclub Discussion |	
+| July 2023   | I, Robot | Alex Proyas | Film - Book club Discussion |	
 | August 2023   | Privacy is Power: Why and How You Should Take Back Control of Your Data  | Carissa Veliz | Anisha |	
 | September 2023   | Turned On: Science, Sex and Robots	          | Kate Devlin | ? |	
 | October 2023   | Privacy in Context | Helen Nissenbaum | Kirsten |	
@@ -31,7 +31,12 @@ If you'd like to join, feel free to contact one of [these](#contact) club member
 | Month - Year      | Book (click for additional resources)      | Author                                   | Moderator |
 | ----------------  |--------------------------------------------|------------------------------------------|-----------|
 | March - 2023    | In AI we trust: power, illusion and control of predictive algorithms | Helga Nowotny   | Kirsten  |
-
+| February - 2023    | Discussion of golden threads | Book club Discussion   | Anisha  |
+| February - 2023    | Discussion of golden threads | Book club Discussion   | Anisha  |
+| February - 2023    | Discussion of golden threads | Book club Discussion   | Anisha  |
+| February - 2023    | Discussion of golden threads | Book club Discussion   | Anisha  |
+| February - 2023    | Discussion of golden threads | Book club Discussion   | Anisha  |
+| February - 2023    | Discussion of golden threads | Book club Discussion   | Anisha  |
 Updating in progress...
 | October - 2021     | [[Artificial Intelligence: A Guide for Thinking Humans]] | Melanie Mitchell               | Olivia    |
 | November - 2021    | The Great Firewall of China	          | James Griffiths	                     | Alicia    |	
