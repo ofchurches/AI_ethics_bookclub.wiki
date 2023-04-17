@@ -19,7 +19,7 @@ If you'd like to join, feel free to contact one of [these](#contact) club member
 | ----------------  |--------------------------------------------|------------------------------------------|-----------|
 | May 2023    | The Data Gaze: Capitalism, Power and Perception| David Beer              | Kristen  |
 | June 2023   | Computer Power and Human Reason		          | Joseph Weizenbaum                     | Alex |	
-
+	Kirsten
 
 
 [↩ Return to book club home](#)
@@ -27,6 +27,9 @@ If you'd like to join, feel free to contact one of [these](#contact) club member
 ## Previous
 | Month - Year      | Book (click for additional resources)      | Author                                   | Moderator |
 | ----------------  |--------------------------------------------|------------------------------------------|-----------|
+| March - 2023    | In AI we trust: power, illusion and control of predictive algorithms | Helga Nowotny   | Kirsten  |
+
+Updating in progress...
 | October - 2021     | [[Artificial Intelligence: A Guide for Thinking Humans]] | Melanie Mitchell               | Olivia    |
 | November - 2021    | The Great Firewall of China	          | James Griffiths	                     | Alicia    |	
 
