@@ -6,6 +6,10 @@ Read [below](#Reading-list) to see the books we've read, are reading and will re
 
 If you'd like to join, feel free to contact one of [these](#contact) club members for more information or join the [AICN](https://www.collaborativenetwork.ai/contact) Slack Workspace yourself and find your way to the #ethics-bookclub channel. Its important to register through the channel because we have a [code of conduct](https://www.collaborativenetwork.ai/code-of-conduct) that we hold ourselves accountable to.
 
+# Bookclub Meetup Details
+Join the jitsi link online: https://meet.jit.si/aicnaiethicsbookclub
+We meet every 3rd Monday of each month except December, January & April. 
+
 # Table of Contents
 [1. Upcoming books](#Upcoming)
 
