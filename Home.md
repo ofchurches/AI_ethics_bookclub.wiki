@@ -72,8 +72,8 @@ Updating in progress...
 | Book          | Author      | Suggested By  |
 | ------------- |-------------| --------------|
 | Heartificial Intelligence: Embracing Our Humanity to Maximize Machines | John Havens | Owen |
-|The Black Box Society: The Secret Algorithms that Control Money and Information |	Frank Pasquale	| |
-|Sensemaking	| Christian Madsbjerg	| Stuart |
+| The Black Box Society: The Secret Algorithms that Control Money and Information |	Frank Pasquale	| |
+| Sensemaking	| Christian Madsbjerg	| Stuart |
 | Hello World |	Hannah Fry	| Owen |
 | Valley of the Gods |	Alexandra Wolfe	| Owen |
 | Self tracking	| Gina Neff and Dawn Nafus | Owen |
@@ -95,41 +95,32 @@ Updating in progress...
 | Humans Need Not Apply	| Jerry Kaplan	| Kristen |
 | Rebooting AI	| Gar Marcus and Ernest Davis | Owen |
 | Zucked	| Roger McNamee	| |
-| The Great Firewall of China	| James Griffiths	| Alicia |
-|Architects of Intelligence: The truth about AI from the people building it	| Martin Ford |	|
-|Dark Matters	| Simone Browne	| |
-|Too Smart	| Jason Sadowski	| |
-|A Human Algorithm	| Flynn Conemann | |	
-|Webtopia – the world-wide wreck of tech	| Peter Lewis | |	
-|Responsible Artificial Intelligence	| Virginia Dignim	| |
-|Artificial Knowing	| Alison Adam	| |
-|Alone Together	| Sherry Turkle | |	
-|Re-engineering Humanity	| Evan Selinger | |	
-|The Ethical Algorithm: The Science of Socially Aware Algorithm Design	| Michael Kearns and Aaron Roth | |	
-|Bit Tyrants: The Political Economy of Silicon Valley	| Rob Larson	| |
-|Machines Like Me	| Ian McEwan	| Donna |
-|Data Feminism	| Catherine D'Ignazio and Lauren F. Klein | |	
-|The Smart Enough City: Putting Technology in Its Place to Reclaim Our Urban Future	| Ben Green | |	
-|Why the Future is Workless	| Tim Dunlop	| Laura |
-|Smart Cities: Big Data, Civic Hackers, and the Quest for a New Utopia	| Anthony Townsend | |	
-|Smart Cities: Introducing Digital Innovation to Cities	| Oliver Gassmann, Jonas Böhm, Maximilian Palmié	| |
-|Smart Cities | Germaine Halegoua | |	
-|Smart Cities, Smart Future: Showcasing Tomorrow	| Cornelia Levy-Bencheton and Mike Barlow	| |
-|Whistleblower: My Journey to Silicon Valley and Fight for Justice at Uber	| Susan Fowler	| |
-|Programmed Inequality	| Mar Hicks | |	
-|Innovation and Equality	| Joshua Gans and Andrew Leigh | |	
-|People's Guide to AI	| Mimi Onuoha | |	
-|Turned On: Science, Sex and Robots	| Kate Devlin | |	
-|Why We Drive: On Freedom, Risk and Taking Back Control	| Matthew Crawford	| |
-|The Promise of Access	| Daniel Greene	| |
-|The Future of Everything	| Tim Dunlop | |	
-|All the Ghosts in the Machine	| Elaine Kasket	| Kristen |
-|Abolish Silicon Valley	| Wendy Liu | |	
-|The Costs of Connection: How Data Is Colonizing Human Life and Appropriating It for Capitalism	| Nick Couldry | |	
-|How We Became Our Data: A Genealogy of the Informational Person | Colin Koopman | |	
-|Cloud Ethics: Algorithms and the Attributes of Ourselves and Others	| Louise Amoore | |	
-|The Data Gaze: Capitalism, Power and Perception	| David Beer	| |
-|Algorithmic Life: Calculative Devices in the Age of Big Data	| Louise Amoore |	|
+| Architects of Intelligence: The truth about AI from the people building it	| Martin Ford |	|
+| Dark Matters	| Simone Browne	| |
+| Too Smart	| Jason Sadowski	| |
+| A Human Algorithm	| Flynn Conemann | |	
+| Webtopia – the world-wide wreck of tech	| Peter Lewis | |	
+| Responsible Artificial Intelligence	| Virginia Dignim	| |
+| Artificial Knowing	| Alison Adam	| |
+| Bit Tyrants: The Political Economy of Silicon Valley	| Rob Larson	| |
+| Machines Like Me	| Ian McEwan	| Donna |
+| The Smart Enough City: Putting Technology in Its Place to Reclaim Our Urban Future	| Ben Green | |	
+| Smart Cities: Big Data, Civic Hackers, and the Quest for a New Utopia	| Anthony Townsend | |	
+| Smart Cities: Introducing Digital Innovation to Cities	| Oliver Gassmann, Jonas Böhm, Maximilian Palmié	| |
+| Smart Cities | Germaine Halegoua | |	
+| Smart Cities, Smart Future: Showcasing Tomorrow	| Cornelia Levy-Bencheton and Mike Barlow	| |
+| Whistleblower: My Journey to Silicon Valley and Fight for Justice at Uber	| Susan Fowler	| |
+| Programmed Inequality	| Mar Hicks | |	
+| Innovation and Equality	| Joshua Gans and Andrew Leigh | |	
+| People's Guide to AI	| Mimi Onuoha | |	
+| Why We Drive: On Freedom, Risk and Taking Back Control	| Matthew Crawford	| |
+| The Promise of Access	| Daniel Greene	| |
+| The Future of Everything	| Tim Dunlop | |	
+| Abolish Silicon Valley	| Wendy Liu | |	
+| The Costs of Connection: How Data Is Colonizing Human Life and Appropriating It for Capitalism	| Nick Couldry | |	
+| How We Became Our Data: A Genealogy of the Informational Person | Colin Koopman | |	
+| Cloud Ethics: Algorithms and the Attributes of Ourselves and Others	| Louise Amoore | |	
+| Algorithmic Life: Calculative Devices in the Age of Big Data	| Louise Amoore |	|
 | Hashtag Activism	| Sarah J. Jackson | |	
 | Black Software: The Internet & Racial Justice, from the AfroNet to Black Lives Matter | Charlton D. McIlwain | Owen |
 | AI in the Wild: Sustainability in the Age of Artificial Intelligence |	Peter Dauvergne |
