@@ -19,8 +19,9 @@ If you'd like to join, feel free to contact one of [these](#contact) club member
 | ----------------  |--------------------------------------------|------------------------------------------|-----------|
 | May 2023    | The Data Gaze: Capitalism, Power and Perception| David Beer   | Kristen  |
 | June 2023   | Computer Power and Human Reason		          | Joseph Weizenbaum  | Alex |	
-| July 2023   | Turned On: Science, Sex and Robots	          | Kate Devlin | ? |	
-	
+| July 2023   |           | | Film ? |	
+| August 2023   | Privacy is Power     | Carissa Veliz | ? |	
+| September 2023   | Turned On: Science, Sex and Robots	          | Kate Devlin | ? |	
 
 [↩ Return to book club home](#)
 
