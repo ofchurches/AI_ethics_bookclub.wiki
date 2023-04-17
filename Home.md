@@ -33,14 +33,17 @@ If you'd like to join, feel free to contact one of [these](#contact) club member
 | March - 2023    | In AI we trust: power, illusion and control of predictive algorithms | Helga Nowotny   | Kirsten  |
 | February - 2023    | Discussion of golden threads | Book club Discussion   | Anisha  |
 | November - 2022    |  |   |  |
-| November - 2022    |  |   |  |
-| November - 2022    |  |   |  |
-| November - 2022    |  |   |  |
-| November - 2022    |  |   |  |
-Updating in progress...
-| October - 2021     | [[Artificial Intelligence: A Guide for Thinking Humans]] | Melanie Mitchell               | Olivia    |
+| October - 2022    |  |   |  |
+| September - 2022    |  |   |  |
+| August - 2022    |  |   |  |
+| July - 2022    |  |   |  |
+| June - 2022    |  |   |  |
+| May - 2022    |  |   |  |
+| April - 2022    |  |   |  |
+| March - 2022    |  |   |  |
+| February - 2022    |  |   |  |
 | November - 2021    | The Great Firewall of China	          | James Griffiths	                     | Alicia    |	
-
+| October - 2021     | [[Artificial Intelligence: A Guide for Thinking Humans]] | Melanie Mitchell               | Olivia    |
 
 | Month - Year      | Book (click for additional resources)      | Author                                   | Moderator | Post-it Note Art|    
 | ----------------  |--------------------------------------------|------------------------------------------|-----------|-----------------| 
